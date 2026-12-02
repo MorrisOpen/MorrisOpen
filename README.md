@@ -11,3 +11,7 @@ I use AI coding agents in my workflow and treat them as a tool, not a replacemen
 - Scripts and process automation
 
 Open to freelance work and junior positions.
+
+## Contact
+
+Email: [MorrisCods@proton.me](mailto:MorrisCods@proton.me)
