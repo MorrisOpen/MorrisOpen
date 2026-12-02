@@ -14,4 +14,5 @@ Open to freelance work and junior positions.
 
 ## Contact
 
-Email: [MorrisCods@proton.me](mailto:MorrisCods@proton.me)
+- Email: [MorrisCods@proton.me](mailto:MorrisCods@proton.me)
+- Telegram: [@uchopa](https://t.me/uchopa)
